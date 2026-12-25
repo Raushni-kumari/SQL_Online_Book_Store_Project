@@ -25,4 +25,4 @@ Strengthened analytical thinking and problem-solving skills.
 **Raushni**  
 Aspiring Data Analyst | SQL | Excel | Power BI
 
-🔗 [View Project](https://github.com/Raushni-kumari/SQL_Online_Book_Store_Project)
+🔗 [View Project]https://github.com/Raushni-kumari/SQL_Online_Book_Store_Project.git
